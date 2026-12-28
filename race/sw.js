@@ -1,4 +1,4 @@
-const CACHE = 'koko-race-v8';
+const CACHE = 'koko-race-v9';
 const SHELL = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
